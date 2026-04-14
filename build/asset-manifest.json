@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.1e4dd2ae.css",
+    "main.js": "/static/js/main.08ad0879.js",
+    "static/js/453.a54efa9f.chunk.js": "/static/js/453.a54efa9f.chunk.js",
+    "static/media/Silo.png": "/static/media/Silo.d09ec3ad4a59b8ed0de1.png",
+    "index.html": "/index.html",
+    "main.1e4dd2ae.css.map": "/static/css/main.1e4dd2ae.css.map",
+    "main.08ad0879.js.map": "/static/js/main.08ad0879.js.map",
+    "453.a54efa9f.chunk.js.map": "/static/js/453.a54efa9f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e4dd2ae.css",
+    "static/js/main.08ad0879.js"
+  ]
+}
